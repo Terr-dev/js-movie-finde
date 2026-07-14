@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<nav class="find-menu">
+    <div class="logo">🎬 MOVIE FINDER</div>
+    <div class="menu-nav">
+        <button class="nav-btn active" data-tab="home">Главная</button>
+        <button class="nav-btn" data-tab="favorites">Избранное</button>  
+    </div>
+    <div class="search-wrapper">
+        <input placeholder="Введите название фильма..." class="search-input">
+        <button class="find-btn" type="button">Поиск</button>
+    </div>
+    <div class="theme-menu">
+        <select class="theme-choise">
+            <option value="dark" class="theme dark">Dark</option>
+            <option value="light" class="theme light">Light</option>
+        </select>
+    </div>
+</nav>
+
+<div class="card-menu">
+    <div class="film-card">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400" alt="Постер" class="img">
+        
+        <div class="film-description">
+            <h3 class="title">Начало</h3>
+            <p class="date">2010</p>
+            <div class="description">
+                <span class="grade">ID: tt1375666</span>
+            </div>
+        </div>
+
+        <div class="made-favorite">
+            <button class="favorite-btn" data-id="tt1375666">Добавить в избранное</button>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">2026 MovieFinder. Все права защищены.</footer>
+</body>
+</html>
